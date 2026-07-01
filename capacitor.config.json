@@ -1,0 +1,7 @@
+{
+  "appId": "com.pippistol.tradingreadiness",
+  "appName": "PPE Trading Readiness",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#F8F6F1"
+}
